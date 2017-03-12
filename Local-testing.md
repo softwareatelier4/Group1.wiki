@@ -1,7 +1,7 @@
 ### Setup
 1. Go to the root of the project folder
 2. `npm install -g istanbul` (for code coverage)
-3. `npm install -g phantomjs-prebuilt` (for functionality testing)
+3. `npm install -g phantomjs-prebuilt` (for functional testing)
 
 ### Testing
 * All, including install: `./test.sh` or `sh test.sh`
