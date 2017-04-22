@@ -4,9 +4,10 @@
 3. `npm install -g phantomjs-prebuilt` (for functional testing)
 
 ### Testing
-* All, including install: `./test.sh` or `sh test.sh`
-* Just run tests: `npm test`, then close the server when finished (`Ctrl+C`)
-* Test code: `npm run test-mocha`
-* Test functionality: `npm run test-nightwatch`
+* Run complete tests, including installations: `npm test`
+* Run complete tests, without installations: `npm run test-fast`
+* Run only `mocha` tests: `npm run test-mocha`
+* Run only UI tests: `npm run test-nightwatch`
+* Do **NOT** use `./test.sh` as it is exclusively for Jenkins
 
-> Note: `test.sh` might fail the first time, try to run it again and see if it works
+> Note: `npm test` might fail the first time, try to run it again and see if it works
